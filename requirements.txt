@@ -1,0 +1,47 @@
+# ===================================================
+# REQUIREMENTS FOR ACCESS TO MYSQL MIGRATION SYSTEM
+# ===================================================
+# Data migration system Access -> MySQL
+# for generic data migration projects
+# ===================================================
+
+# Manejo de archivos de configuración
+python-dotenv==1.1.1
+
+# Análisis y manipulación de datos
+pandas==2.3.3
+numpy==2.3.4
+
+# Conectores de base de datos
+mysql-connector-python==9.4.0  # Conexión MySQL
+pyodbc==5.3.0                  # Lectura archivos Access (.accdb)
+
+# Dependencias de pandas para fechas
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+
+# Utilidades adicionales
+six==1.17.0
+typing_extensions==4.15.0
+
+# Testing y desarrollo (opcional)
+pytest==8.4.2                  # Framework de testing
+pytest-mock==3.15.1            # Utilidades de mocking para pytest
+
+# ===================================================
+# INSTALACIÓN:
+# pip install -r requirements.txt
+# ===================================================
+# 
+# TESTING:
+# pytest test_migration_unit.py -v
+# ===================================================
+# 
+# NOTAS IMPORTANTES:
+# - mysql-connector-python: Conector oficial de MySQL
+# - pyodbc: Requerido para leer archivos Access en Windows
+# - pandas: Para manipulación de DataFrames
+# - python-dotenv: Para cargar variables de entorno desde .env
+# - pytest: Para ejecutar tests unitarios (desarrollo)
+# ===================================================

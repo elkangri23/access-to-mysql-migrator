@@ -1,0 +1,40 @@
+{
+    "required_columns": [
+        "id",
+        "category", 
+        "status",
+        "first_name",
+        "last_name",
+        "email",
+        "address",
+        "phone"
+    ],
+    "data_types": {
+        "id": "integer",
+        "category": "string",
+        "status": "boolean",
+        "first_name": "string",
+        "last_name": "string",
+        "email": "string",
+        "address": "string",
+        "phone": "string"
+    },
+    "null_restrictions": {
+        "id": false,
+        "category": false,
+        "status": false,
+        "first_name": false,
+        "last_name": false,
+        "email": false,
+        "address": false,
+        "phone": false
+    },
+    "unique_columns": ["id", "email"],
+    "value_ranges": {
+        "id": {"min": 1, "max": 999999}
+    },
+    "string_patterns": {
+        "email": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+        "phone": "^[0-9-+()\\s]{7,15}$"
+    }
+}
